@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thanks - we'll be in touch</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Thank you!</h1>
+      <p class="sub">Your request is in. A lawyer will call you within the hour.</p>
+      <a class="cta" href="https://wa.me/14155238886?text=Hi%2C%20I%20just%20submitted%20a%20request">Message us on WhatsApp</a>
+    </div>
+  </header>
+  <main class="container">
+    <p class="muted">Reference: <span id="ref"></span></p>
+  </main>
+  <script src="analytics.js"></script>
+  <script>
+    window.track && window.track("thank_you_view");
+    document.getElementById("ref").textContent =
+      "LEAD-" + Date.now().toString(36).toUpperCase();
+  </script>
+</body>
+</html>
