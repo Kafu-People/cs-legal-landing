@@ -28,3 +28,92 @@
           <span class="chip">✓ Reply in &lt; 1 hour</span>
           <span class="chip">✓ 500+ cases handled</span>
           <span class="chip">✓ Confidential</span>
+        </div>
+        <div class="rating">
+          <span class="stars">★★★★★</span>
+          <span class="muted">Rated 4.9/5 by 320+ clients</span>
+        </div>
+      </div>
+
+      <aside id="lead" class="lead-card">
+        <h2>Get your free consultation</h2>
+        <p class="lead-sub">No obligation. We'll never share your details.</p>
+        <form id="lead-form" novalidate>
+          <input name="name" placeholder="Full name" required />
+          <input name="phone" placeholder="Phone" inputmode="tel" required />
+          <input name="email" type="email" placeholder="Email (optional)" />
+          <select name="service_type" required>
+            <option value="">Type of matter…</option>
+            <option>Family</option><option>Immigration</option>
+            <option>Property</option><option>Employment</option>
+          </select>
+          <input name="region" placeholder="Region / City" />
+          <button type="submit">Request my consultation →</button>
+          <p class="err" id="err" hidden></p>
+          <p class="reassure">🔒 Secure · Replies within the hour</p>
+        </form>
+      </aside>
+    </div>
+  </header>
+
+  <section class="stat-band">
+    <div class="container stat-grid">
+      <div><b>500+</b><span>cases handled</span></div>
+      <div><b>4.9/5</b><span>client rating</span></div>
+      <div><b>&lt; 1 hr</b><span>avg. response</span></div>
+      <div><b>12</b><span>specialist lawyers</span></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="steps">
+      <h2 class="section-title">How it works</h2>
+      <div class="step-grid">
+        <div class="step"><div class="step-no">1</div><h3>Share your case</h3><p>30-second form — name, phone and what you need help with.</p></div>
+        <div class="step"><div class="step-no">2</div><h3>We match a lawyer</h3><p>Your matter is routed to the right specialist automatically.</p></div>
+        <div class="step"><div class="step-no">3</div><h3>Get a callback</h3><p>A lawyer calls you back, usually within the hour.</p></div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h2 class="section-title">What clients say</h2>
+      <div class="t-grid">
+        <figure class="t-card"><blockquote>"Called me back in 20 minutes and sorted my visa issue. Incredible."</blockquote><figcaption>— Maria K., Immigration</figcaption></figure>
+        <figure class="t-card"><blockquote>"Clear advice, no pressure, fair pricing. Highly recommend."</blockquote><figcaption>— James O., Property</figcaption></figure>
+        <figure class="t-card"><blockquote>"They handled my case with real care. Thank you."</blockquote><figcaption>— Priya S., Family</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="qr-section">
+      <div class="qr-card">
+        <div>
+          <h2>Prefer WhatsApp?</h2>
+          <p class="muted">Scan to start a chat instantly — we'll pick up the conversation right away.</p>
+        </div>
+        <div class="qr-wrap">
+          <img id="qr" alt="WhatsApp QR" width="180" height="180" />
+        </div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2 class="section-title">Common questions</h2>
+      <details><summary>Is the consultation really free?</summary><p>Yes — your first 15-minute consultation is free with no obligation.</p></details>
+      <details><summary>How fast will I hear back?</summary><p>Most clients get a callback within the hour during business hours.</p></details>
+      <details><summary>What areas of law do you cover?</summary><p>Family, immigration, property and employment law, with specialist lawyers for each.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="brand"><span class="brand-mark">⚖︎</span> Meridian Legal</span>
+      <small>© 2024 Meridian Legal. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="consent.js"></script>
+  <script src="analytics.js"></script>
+  <script src="qr.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
